@@ -54,11 +54,11 @@ FlClash 是一款基于 Flutter 开发的开源、跨平台图形化代理客户
 
 然后点击界面左侧菜单配置，点击右下角➕键，如下图所示。
 
-![alt](url)
+![FlClash 添加配置](https://github.com/user-attachments/assets/db11ff5a-fd0d-4426-b996-7038ba710ceb)
 
 然后在右侧滑出的菜单中选择URL 通过URL获取配置文件，如下图所示。
 
-![alt](url)
+![FlClash 添加配置通过URL](https://github.com/user-attachments/assets/332996b8-d5c5-4796-8abd-530cf7349438)
 
 在弹出的窗口中粘贴节点订阅地址即可，如下图所示。
 
@@ -66,19 +66,19 @@ FlClash 是一款基于 Flutter 开发的开源、跨平台图形化代理客户
 
 无论是URL方式导入节点还是文件方式还是扫描二维码方式导入节点，成功导入节点配置文件后如下图所示，然后点击配置文件启用该配置文件。
 
-![alt](url)
+![FlClash 成功导入配置文件](https://github.com/user-attachments/assets/4dd0ef6f-5916-417a-9b3c-b25686c32c27)
 
 #### 选择代理节点
 
 在添加完订阅地址之后，需要选择一个代理节点使用，点击软件左侧菜单代理，然后选择任意节点即可，如下图所示，其中最右下角的图标为延迟测试，可以先进行延迟测试，数值越小代表速度越快。
 
-![alt](url)
+![FlClash 选择代理节点](https://github.com/user-attachments/assets/684b9813-4254-445f-a856-a11b51848b15)
 
 ### 启用代理
 
 启用系统代理，需要点击软件左侧菜单仪表盘选项卡，找到系统代理开关，出站模式选择规则即可，最后点击右小角图标开启代理。
 
-![alt](url)
+![FlClash 启用代理](https://github.com/user-attachments/assets/af6fa17c-723a-43a7-bc28-5265074d30e4)
 
 #### 出站模式
 
