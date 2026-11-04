@@ -1,4 +1,4 @@
-# 下载之前先看「还在不在维护」
+# Clash 客户端下载之前：先看还维不维护
 
 很多人一上来就搜安装包，装完才发现壳子半年没更新——新节点导入报错、协议对不上、系统代理开关灰掉。本页按「能不能当主力」把客户端拆开，侧栏每一页都有截图和具体下载位。
 
@@ -14,7 +14,7 @@
 |---|---|
 | 桌面主力 | [[Clash-Verge-Rev|Clash Verge Rev]] |
 | 跨端统一 UI | [[FlClash|FlClash]] |
-| 安卓 Meta | [[Clash-Meta-For-Android|Clash Meta for Android]] |
+| 安卓 Clash Meta | [[Clash-Meta-For-Android|Clash Meta for Android]] |
 | Mac 菜单栏 | [[ClashX-Meta|ClashX Meta]] |
 | 带 iOS | [[Clash-Mi|Clash Mi]] · [[Karing|Karing]] |
 | 轻量 / 尝鲜 | [[Bettbox|Bettbox]] · [[Clash-Nyanpasu|Clash Nyanpasu]] · [[Sparkle|Sparkle]] |
@@ -29,7 +29,7 @@
 1. **杀软误报**：不少壳带 TUN / 驱动，Windows Defender 会拦；先加排除再解压。
 2. **订阅 404 / 空列表**：多半是链接过期或机场要 UA；换客户端前先在浏览器里确认链接还能拉到 YAML。
 3. **「系统代理开了但没网」**：检查有没有同时开 VPN / 其它代理壳；两个抢 7890 一类端口很常见。
-4. **只更新了客户端、没更新内核**：Meta 系以 Mihomo 为准，壳再新、核心太旧也会挂新协议。
+4. **只更新了客户端、没更新内核**：以 Mihomo（Clash Meta）内核为准，壳再新、核心太旧也会挂新协议。
 
 ## 本库全部客户端页
 
