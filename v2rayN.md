@@ -1,110 +1,54 @@
-# v2rayN 官网下载中文资源分享(2026最新)
+# v2rayN
 
-<img alt="v2rayN 官网下载中文资源分享" src="https://github.com/user-attachments/assets/2d90c596-2642-444e-8d22-6abdfc02b727" />
+<img alt="v2rayN" src="https://github.com/user-attachments/assets/2d90c596-2642-444e-8d22-6abdfc02b727" />
 
-## 软件简介
+## 说说这东西
 
-v2rayN 是一款基于 .NET 框架开发的开源 Windows 图形化客户端。作为 V2Ray/Xray/sing-box/Mihomo 核心最知名的图形界面之一，它以协议支持全、更新频率高以及完全免费开源的特性，成为了全球数百万 Windows 用户进行网络调试和跨境加速的首选。
+**v2rayN** 是另一条产品线（Xray 等）。Clash 订阅请用 **Clash Verge Rev**；你同时玩 V 系再留着它。
 
-## 软件界面
-
-![v2rayN 主界面](https://github.com/user-attachments/assets/0d39b220-75df-45cc-a73d-12f936bc5b7d)
-
-## 官网下载
+## 去哪下
 
 - [v2rayN GitHub 下载](https://github.com/2dust/v2rayN/releases)
 - [v2rayN 官网下载](https://v2rayn.org/v2rayn-download/)
-
-## 订阅节点
-
-1. **扬帆云**
-- **节点特色**：年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！
-- **优惠购买**：[优惠购买链接](https://clash-official-github.affout.com/yangfanyun/)
-
-2. **疾风云**
-- **节点特色**：年付低至9元/月！便宜IPLC专线机场，晚高峰不卡，完美解锁ChatGPT及流媒体！
-- **优惠购买**：[优惠购买链接](https://clash-official-github.affout.com/jfcloud/)
-
-3. **大哥云**
-- **节点特色**：年付低至7元/月！5年稳定老牌机场，国内高速中转隧道，解锁流媒体及ChatGPT工具！
-- **优惠购买**：[优惠购买链接](https://clash-official-github.affout.com/dageyun/)
-
-4. **龙猫云**
-- **节点特色**：年付低至15元/月！高品质IPLC高速专线加密隧道，解锁流媒体及ChatGPT等各类AI！
-- **优惠购买**：[优惠购买链接](https://clash-official-github.affout.com/totorocloud/)
-
-5. **肥猫云**
-- **节点特色**：年付低至6元/月！全专线中转隧道，高速大带宽不限设备数！高峰时段流媒体4K秒开！ 
-- **优惠购买**：[优惠购买链接](https://clash-official-github.affout.com/fatcatcloud/)
-
-## 订阅设置
-
-一些代理机场往往会提供一个订阅地址，就可以使用订阅方式导入节点信息，点击软件主界面的订阅分组，点击订阅分组设置，如下图所示：
-
-![v2rayN 订阅分组](https://github.com/user-attachments/assets/c88026c6-9173-4759-9771-d3204b5fcb84)
-
-在弹出的窗口中点击添加，如下图所示：
-
-![v2rayN 添加订阅分组](https://github.com/user-attachments/assets/ab2f51a9-e69c-40b4-8324-5f549b788a2c)
-
-随后在弹窗的窗口中，输入别名，在可选地址(Url)部分粘贴订阅地址，点击添加，然后点击确定，如下图所示：
-
-![v2rayN 订阅分组设置](https://github.com/user-attachments/assets/3aaea2dd-3dc7-4ad6-899f-0a098e886345)
-
-添加完成后，点击软件主界面的订阅分组，然后点击更新全部订阅(不通过代理)即可成功使用订阅地址添加节点信息，如下图所示：
-
-![v2rayN 更新全部订阅](https://github.com/user-attachments/assets/9edf4e70-ed07-48fa-9a01-68b38513f7c9)
-
-在添加完节点信息后，开启系统代理并选择路由模式，即可开始使用代理服务器上网了，如下面系统代理及路由模式章节所述。
-
-### 选择节点
-
-在软件主界面选择任意节点，单击鼠标右键，在弹出的窗口中扎到设为活动服务器即可选择节点，如下图所示，然后开启系统代理即可，也可以选择任意节点，双击鼠标左键选择节点。
-
-![v2rayN 选择节点](https://github.com/user-attachments/assets/89e68a35-6c3f-4fda-a341-35b73a859cb7)
-
-### 系统代理
-
-按照上面的配置教程配置完服务器（节点）后，需要设置系统代理才能让浏览器支持科学上网功能，在任务栏右下角系统托盘找到软件的图标，在图标上单击鼠标右键，点击自动配置系统代理，此时软件的图标会标称红色，至此就可以开始使用了，打开 [Google](https://www.google.com/) 试试能不能访问吧。
-
-![v2rayN 自动配置系统代理](https://github.com/user-attachments/assets/a44d5dec-da05-4b37-8d98-308a669363de)
-
-### 路由模式
-
-路由的功能是将入站数据按需求由不同的出站连接发出，以达到按需代理的目的。这一功能的常见用法是分流国内外流量，可以通过内部机制判断不同地区的流量，然后将它们发送到不同的出站代理，有以下三种路由模式可以选择。
-
-- 绕过大陆(Whitelist)模式：即原先版本里的白名单，只是白名单内的网站通过节点服务器代理上网
-- 黑名单(Blacklist)模式：除了黑名单内的网站，其余网站都通过节点服务器代理上网
-- 全局(Global)模式：所有网站通过节点服务器代理上网
-
-根据不同的需求选择合适的路由模式，一般选择白名单模式。
-
-![v2rayN 路由模式](https://github.com/user-attachments/assets/5b8d9523-0ea7-4770-bc34-d655bb31d272)
-
-## 更多推荐
-
-| 客户端                    | 维护状态           | 适配平台                              | 仓库 | 教程 |
-|------------------------|----------------|-----------------------------------|----|----|
-| Bettbox                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/appshubcc/Bettbox) | [查看](https://github.com/clash-official/clash/wiki/Bettbox) |
-| Clash for Android      | :red_circle:   | Android                           | [备份](https://download.clash.dev/clash-for-android/) | [查看](https://github.com/clash-official/clash/wiki/Clash-for-Android) |
-| Clash for Windows      | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-for-windows/) | [查看](https://github.com/clash-official/clash/wiki/Clash-for-Windows) |
-| Clash Meta For Android | :green_circle: | Android                           | [官方](https://github.com/MetaCubeX/ClashMetaForAndroid) | [查看](https://github.com/clash-official/clash/wiki/Clash-Meta-For-Android) |
-| Clash Mi               | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/clashmi) | [查看](https://github.com/clash-official/clash/wiki/Clash-Mi) |
-| Clash Nyanpasu         | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/LibNyanpasu/clash-nyanpasu) | [查看](https://github.com/clash-official/clash/wiki/Clash-Nyanpasu) |
-| Clash Verge            | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-verge/) | [查看](https://github.com/clash-official/clash/wiki/Clash-Verge) |
-| Clash Verge Rev        | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/clash-verge-rev/clash-verge-rev) | [查看](https://github.com/clash-official/clash/wiki/Clash-Verge-Rev) |
-| ClashX                 | :red_circle:   | Mac                               | [备份](https://download.clash.dev/clashx/) | [查看](https://github.com/clash-official/clash/wiki/ClashX) |
-| ClashX Meta            | :green_circle: | Mac                               | [官方](https://github.com/MetaCubeX/ClashX.Meta) | [查看](https://github.com/clash-official/clash/wiki/ClashX-Meta) |
-| FlClash                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/chen08209/FlClash) | [查看](https://github.com/clash-official/clash/wiki/FlClash) |
-| Karing                 | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/karing) | [查看](https://github.com/clash-official/clash/wiki/Karing) |
-| Sparkle                | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/xishang0128/sparkle) | [查看](https://github.com/clash-official/clash/wiki/Sparkle) |
-| Surfboard              | :green_circle: | Android                           | [官方](https://github.com/getsurfboard/surfboard) | [查看](https://github.com/clash-official/clash/wiki/Surfboard) |
-| v2rayN                 | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/2dust/v2rayN) | [查看](https://github.com/clash-official/clash/wiki/v2rayN) |
-| v2rayNG                | :green_circle: | Android                           | [官方](https://github.com/2dust/v2rayNG) | [查看](https://github.com/clash-official/clash/wiki/v2rayNG) |
-| V2rayU                 | :green_circle: | Mac                               | [官方](https://github.com/yanue/V2rayU) | [查看](https://github.com/clash-official/clash/wiki/V2rayU) |
-
-## 参考资源
-
 - [v2rayN](https://v2rayn.org/?utm_source=github&utm_medium=clash-official)
 
-*v2rayN 官网下载中文资源分享*
+## 瞅一眼界面
+
+![v2rayN](https://github.com/user-attachments/assets/0d39b220-75df-45cc-a73d-12f936bc5b7d)
+
+## 使用时注意
+
+订阅用规则模式就好。一台电脑别同时开好几个系统代理，会乱。
+
+## 设置过程
+
+![v2rayN 1](https://github.com/user-attachments/assets/c88026c6-9173-4759-9771-d3204b5fcb84)
+
+![v2rayN 2](https://github.com/user-attachments/assets/ab2f51a9-e69c-40b4-8324-5f549b788a2c)
+
+![v2rayN 3](https://github.com/user-attachments/assets/3aaea2dd-3dc7-4ad6-899f-0a098e886345)
+
+![v2rayN 4](https://github.com/user-attachments/assets/9edf4e70-ed07-48fa-9a01-68b38513f7c9)
+
+![v2rayN 5](https://github.com/user-attachments/assets/89e68a35-6c3f-4fda-a341-35b73a859cb7)
+
+![v2rayN 6](https://github.com/user-attachments/assets/a44d5dec-da05-4b37-8d98-308a669363de)
+
+![v2rayN 7](https://github.com/user-attachments/assets/5b8d9523-0ea7-4770-bc34-d655bb31d272)
+
+## 订阅可以先从这些瞅瞅
+
+- **扬帆云**：年付低至10元/月。IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具。 → [链接](https://clash-official-github.affout.com/yangfanyun/)
+- **疾风云**：年付低至9元/月。便宜IPLC专线机场，晚高峰不卡，能解锁ChatGPT及流媒体。 → [链接](https://clash-official-github.affout.com/jfcloud/)
+- **大哥云**：年付低至7元/月。5年稳定老牌机场，国内中转隧道，解锁流媒体及ChatGPT工具。 → [链接](https://clash-official-github.affout.com/dageyun/)
+- **龙猫云**：年付低至15元/月。高品质IPLC专线加密隧道，解锁流媒体及ChatGPT等各类AI。 → [链接](https://clash-official-github.affout.com/totorocloud/)
+- **肥猫云**：年付低至6元/月。全专线中转隧道，大带宽不限设备数。高峰时段流媒体4K秒开。 → [链接](https://clash-official-github.affout.com/fatcatcloud/)
+
+## 另外几页
+
+- [Clash Verge Rev](https://github.com/clash-official/clash/wiki/Clash-Verge-Rev)
+- [Clash Meta for Android](https://github.com/clash-official/clash/wiki/Clash-Meta-For-Android)
+
+## 官网
+
+- [v2rayN](https://v2rayn.org/?utm_source=github&utm_medium=clash-official)
